@@ -16,4 +16,5 @@ Here are some ideas to get you started:
 -->
 i try to do things that interest me
 
-| python | java | javascript | typescript | react
+[![My Skills](https://skillicons.dev/icons?i=python,java,js,html,css,react,typescript,tailwind&perline=5)](https://skillicons.dev)
+
