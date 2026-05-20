@@ -1,4 +1,5 @@
- hello
+
+ <p align="center"> hello </p>
 
 <!--
 **harsheta-6/harsheta-6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,7 +15,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-i try to do things that interest me
+<p align="center">i try to do things that interest me</p>
 
-[![My Skills](https://skillicons.dev/icons?i=python,java,js,html,css,react,typescript,tailwind&perline=5)](https://skillicons.dev)
-
+<p align="center">
+ <a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,typescript,tailwind&perline=5" />
+ </a>
+</p>
