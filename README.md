@@ -1,4 +1,4 @@
-## Hi there 👋
+ hello
 
 <!--
 **harsheta-6/harsheta-6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+i try to do things that interest me
+
+| python | java | javascript | typescript | react
