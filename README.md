@@ -16,9 +16,3 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <p align="center">i try to do things that interest me</p>
-
-<p align="center">
- <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,typescript,tailwind&perline=5" />
- </a>
-</p>
